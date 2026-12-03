@@ -60,4 +60,6 @@ him at the head of the table.
 - First run (22 Nov): Hisham (skills research) and Ahmed (Equipment Library audit) did real work; Ram, Aiman and Saif
   wait for their files; Ali's minutes list 4 decisions for Ahmed.
 - Skills installed 22 Nov: 8D Guru, Excel Hygiene, HR Recruiting (`.claude/skills/INSTALLED.md`).
-- Microsoft 365 connector added; the Microsoft sign-in is still to be finished. Until then files come through the chat.
+- Microsoft 365 connected 3 Dec 2026, read-only (Outlook and OneDrive can be read). Writing to OneDrive needs
+  Files.ReadWrite.All from the company's Microsoft 365 admin; until then the agents hand finished files to Ahmed.
+- 3 Dec: Ahmed agent checked Outlook for value creation, found VC#0041 (Emergency Lights) and prepared tracker Rev 1.3.
